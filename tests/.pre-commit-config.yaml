@@ -1,6 +1,6 @@
 repos:
-  - repo: https://github.com/boidolr/ast-grep-pre-commit
-    rev: main
+  - repo: .
+    rev: HEAD
     hooks:
       - alias: ast-grep-pass
         id: ast-grep
